@@ -85,3 +85,16 @@ Reach us at **estimates@crewthatcares.com** or **(605) 965-2727**.
 Crew Restoration & Construction is committed to making this website usable by everyone, including people who rely on assistive technologies. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at the AA conformance level. The site is built to be compatible with screen readers and keyboard navigation, and we work to ensure that images carry meaningful alternative text, color contrast meets minimum ratios, and forms are properly labeled.
 
 Accessibility is an ongoing effort, not a one-time checkbox. If you encounter a barrier, a page that doesn't load correctly with a screen reader, a form you can't complete, or any other accessibility issue, please let us know. Contact us at **estimates@crewthatcares.com** or **(605) 965-2727** and describe the problem as specifically as you can. We will work to address reported issues within a reasonable timeframe. You may also reach us by mail at 3503 South Norton Avenue, Sioux Falls, SD 57105.
+
+## SMS / Text Messaging Terms
+
+Crew Restoration & Construction runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Crew Restoration & Construction customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (605) 965-2727 or email estimates@crewthatcares.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
