@@ -11,7 +11,7 @@ hero: "https://images.crew3r.com/blog/2026/10/when-to-obtain-a-building-permit/h
 og: "https://images.crew3r.com/blog/2026/10/when-to-obtain-a-building-permit/hero.webp"
 generated_at: "2026-10-05T00:01:53Z"
 manual_override: false
-internal_links: ["/services/general-contracting/", "/services/deck-construction/", "/services/roofing/", "/blog/5-common-siding-installation-mistakes-to-avoid/", "/contact/", "/"]
+internal_links: ["/services/general-contracting/", "/services/roofing/", "/blog/5-common-siding-installation-mistakes-to-avoid/", "/contact/", "/"]
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Blog", "url": "/blog/"}, {"name": "When to Obtain a Building Permit: A Sioux Falls Homeowner's Guide"}]
 faq: [{"question": "Do I need a permit to finish my basement in Sioux Falls?", "answer": "Typically, yes. Finishing a lower level is one of the projects that requires a building permit, and electrical, plumbing, and mechanical work each need their own permit. Confirm with the City of Sioux Falls and pull permits before framing starts."}, {"question": "Does replacing a few windows require a permit?", "answer": "Window and exterior door replacements are on the list of projects that typically require a building permit. Check with the city before swapping units."}, {"question": "Is a permit required to build a storage shed?", "answer": "Building a storage shed is on the list of projects that typically require a building permit. Requirements vary by location and project, so confirm with the city before you build."}, {"question": "Do fences and driveways need a building permit?", "answer": "Not a building permit specifically. Fences, carports, home occupations, signs, and driveways need permits from the city's Zoning Department rather than a building permit, so they still require approval before installation."}]
 published_at: "2026-10-05"
@@ -67,4 +67,4 @@ If you're planning a remodel, re-roof, or addition and want the permitting and i
 
 The cost of getting the permit question wrong almost always outweighs the few minutes it takes to call the city first. If you have work scheduled, confirm the permit requirement before the first tool touches your house.
 
-To get a written scope for a permitted remodel, roof, deck, or addition, [call Crew Restoration & Construction at (605) 965-2727](tel:+16059652727).
+To get a written scope for a permitted remodel, roof, or addition, [call Crew Restoration & Construction at (605) 965-2727](tel:+16059652727).

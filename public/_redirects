@@ -649,3 +649,16 @@
 /service-areas/worthington-mn/siding-gutters/ /services/siding-exterior-repair/ 301
 /service-areas/yankton-sd/siding-gutters /services/siding-exterior-repair/ 301
 /service-areas/yankton-sd/siding-gutters/ /services/siding-exterior-repair/ 301
+# client removed Deck Construction + Excavations (Mohsin, 2026-12-02)
+/services/deck-construction/ /services/general-contracting/ 301
+/services/deck-construction /services/general-contracting/ 301
+/services/excavations/ /services/foundation-installation/ 301
+/services/excavations /services/foundation-installation/ 301
+/service-areas/brandon-sd/excavations/ /service-areas/brandon-sd/foundation-installation/ 301
+/service-areas/brandon-sd/excavations /service-areas/brandon-sd/foundation-installation/ 301
+/service-areas/dakota-dunes-sd/excavations/ /service-areas/dakota-dunes-sd/ 301
+/service-areas/dakota-dunes-sd/excavations /service-areas/dakota-dunes-sd/ 301
+/service-areas/harrisburg-sd/excavations/ /service-areas/harrisburg-sd/foundation-installation/ 301
+/service-areas/harrisburg-sd/excavations /service-areas/harrisburg-sd/foundation-installation/ 301
+/service-areas/tea-sd/excavations/ /service-areas/tea-sd/foundation-installation/ 301
+/service-areas/tea-sd/excavations /service-areas/tea-sd/foundation-installation/ 301
