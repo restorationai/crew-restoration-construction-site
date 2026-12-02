@@ -224,7 +224,7 @@
   "published": "2026-07-23"
  },
  "/blog/when-to-obtain-a-building-permit/": {
-  "modified": "2026-10-05",
+  "modified": "2026-12-02",
   "published": "2026-10-05"
  },
  "/blog/who-to-call-for-flooded-basement/": {
@@ -380,7 +380,7 @@
   "published": "2026-11-13"
  },
  "/locations/sioux-city-ia/": {
-  "modified": "2026-11-29",
+  "modified": "2026-12-02",
   "published": "2026-10-19"
  },
  "/privacy/": {
@@ -727,10 +727,6 @@
   "modified": "2026-11-26",
   "published": "2026-09-29"
  },
- "/service-areas/brandon-sd/excavations/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
  "/service-areas/brandon-sd/fire-damage-restoration/": {
   "modified": "2026-11-26",
   "published": "2026-07-26"
@@ -988,10 +984,6 @@
   "published": "2026-07-26"
  },
  "/service-areas/dakota-dunes-sd/emergency-water-removal/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
- "/service-areas/dakota-dunes-sd/excavations/": {
   "modified": "2026-11-26",
   "published": "2026-09-29"
  },
@@ -1472,10 +1464,6 @@
   "published": "2026-07-26"
  },
  "/service-areas/harrisburg-sd/emergency-water-removal/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
- "/service-areas/harrisburg-sd/excavations/": {
   "modified": "2026-11-26",
   "published": "2026-09-29"
  },
@@ -2935,10 +2923,6 @@
   "modified": "2026-11-26",
   "published": "2026-09-29"
  },
- "/service-areas/tea-sd/excavations/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
  "/service-areas/tea-sd/fire-damage-restoration/": {
   "modified": "2026-11-26",
   "published": "2026-07-26"
@@ -3271,19 +3255,11 @@
   "modified": "2026-11-26",
   "published": "2026-07-26"
  },
- "/services/deck-construction/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
  "/services/emergency-board-up-tarping/": {
   "modified": "2026-11-26",
   "published": "2026-07-26"
  },
  "/services/emergency-water-removal/": {
-  "modified": "2026-11-26",
-  "published": "2026-09-29"
- },
- "/services/excavations/": {
   "modified": "2026-11-26",
   "published": "2026-09-29"
  },
