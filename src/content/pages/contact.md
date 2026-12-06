@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact Crew Restoration & Construction | Restoration in Sioux Falls"
-h1: "Contact Crew Restoration & Construction"
+h1: "Contact Crew Restoration & Construction Inc."
 meta_description: "Call (605) 965-2727 for restoration services in Sioux Falls and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "crew restoration & construction contact"
 secondary_keywords: ["restoration company contact"]
