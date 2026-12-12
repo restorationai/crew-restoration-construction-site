@@ -67,6 +67,8 @@ export const brand = {
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "G-GCKPEW6C00",
   clarityProjectId: "zlbhrym1x3",
+  // Client-owned Meta pixel (Kyle 2026-12-12: "please install our Meta pixel on crew3r.com, in the header on every page")
+  metaPixelId: "1752597932562252",
   logoUrl: "/images/logo.png",
   licenseNumbers: ["3814"] as string[],
   licenseAuthority: "",
