@@ -120,6 +120,8 @@ const ctx: PageSchemaContext = {
     <meta name="description" content={meta_description} />
     <link rel="canonical" href={fullCanonical} />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
+    {/* Homepage-only business profile verification tag, requested by the client (Crew, 2026-12-14). */}
+    {Astro.url.pathname === "/" && <meta name="business-profile-verification" content="qIbfx9Dr1PBdOxHenzBPpWpiZc0KAmbj1A3vBBXxZOI" />}
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pageTitle} />
