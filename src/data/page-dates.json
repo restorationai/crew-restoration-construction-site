@@ -535,6 +535,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/alcester-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/alcester-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/alton-ia/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -590,6 +598,14 @@
  "/service-areas/alton-ia/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/alvord-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/alvord-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/anderson-sd/": {
   "modified": "2026-12-06",
@@ -799,6 +815,26 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/brant-lake-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/brant-lake-sd/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/brant-lake-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/bridgewater-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/bridgewater-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/brookings-sd/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -866,6 +902,14 @@
  "/service-areas/brookings-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/canistota-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/canistota-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/canton-sd/": {
   "modified": "2026-12-06",
@@ -935,11 +979,27 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/centerville-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/centerville-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/chancellor-sd/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
  "/service-areas/chancellor-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/colman-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/colman-sd/water-damage-restoration/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
@@ -1147,6 +1207,22 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/dolton-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dolton-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/doon-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/doon-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/edgerton-mn/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1202,6 +1278,14 @@
  "/service-areas/edgerton-mn/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/egan-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/egan-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/elk-point-sd/": {
   "modified": "2026-12-06",
@@ -1267,9 +1351,25 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/ellsworth-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ellsworth-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/emerson-ne/": {
   "modified": "2026-12-06",
   "published": "2026-10-21"
+ },
+ "/service-areas/fairview-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fairview-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/flandreau-sd/": {
   "modified": "2026-12-06",
@@ -1503,6 +1603,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/hardwick-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hardwick-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/harrisburg-sd/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1618,6 +1726,22 @@
  "/service-areas/hartford-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/hatfield-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hatfield-mn/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hatfield-mn/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hatfield-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/hawarden-ia/": {
   "modified": "2026-12-06",
@@ -1747,6 +1871,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/hudson-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hudson-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/hull-ia/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1823,6 +1955,22 @@
   "modified": "2026-12-06",
   "published": "2026-10-04"
  },
+ "/service-areas/hurley-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hurley-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ihlen-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ihlen-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/inwood-ia/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -1831,9 +1979,33 @@
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
+ "/service-areas/irene-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irene-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/jasper-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/jasper-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/jefferson-sd/": {
   "modified": "2026-12-06",
   "published": "2026-10-21"
+ },
+ "/service-areas/kenneth-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/kenneth-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/kingsley-ia/": {
   "modified": "2026-12-06",
@@ -1890,6 +2062,18 @@
  "/service-areas/kingsley-ia/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/lake-madison-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lake-madison-sd/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lake-madison-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/larchwood-ia/": {
   "modified": "2026-12-15",
@@ -2031,6 +2215,26 @@
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
+ "/service-areas/lismore-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lismore-mn/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lismore-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/little-rock-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/little-rock-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/luverne-mn/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -2159,6 +2363,22 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/magnolia-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/magnolia-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/marion-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/marion-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/meadow-view-addition-sd/": {
   "modified": "2026-12-06",
   "published": "2026-10-03"
@@ -2236,6 +2456,14 @@
   "published": "2026-12-15"
  },
  "/service-areas/monroe-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/montrose-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/montrose-sd/water-damage-restoration/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
@@ -3075,6 +3303,22 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/trent-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/trent-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/trosky-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/trosky-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/valley-springs-sd/": {
   "modified": "2026-12-06",
   "published": "2026-10-04"
@@ -3082,6 +3326,14 @@
  "/service-areas/valley-springs-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-04"
+ },
+ "/service-areas/viborg-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/viborg-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/volga-sd/": {
   "modified": "2026-12-06",
@@ -3146,6 +3398,14 @@
  "/service-areas/walthill-ne/": {
   "modified": "2026-12-06",
   "published": "2026-10-21"
+ },
+ "/service-areas/wentworth-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/wentworth-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/winnebago-ne/": {
   "modified": "2026-12-06",
