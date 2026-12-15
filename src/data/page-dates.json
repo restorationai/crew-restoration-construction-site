@@ -627,6 +627,26 @@
   "modified": "2026-12-06",
   "published": "2026-10-03"
  },
+ "/service-areas/ashton-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ashton-ia/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ashton-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/aurora-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/aurora-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/baltic-sd/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1003,6 +1023,14 @@
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
+ "/service-areas/chandler-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/chandler-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/chatsworth-ia/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -1367,6 +1395,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/elkton-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/elkton-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/ellsworth-mn/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -1570,6 +1606,14 @@
  "/service-areas/garretson-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/gayville-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gayville-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/george-ia/": {
   "modified": "2026-12-06",
@@ -2115,6 +2159,14 @@
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
+ "/service-areas/lake-wilson-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lake-wilson-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/larchwood-ia/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -2416,6 +2468,14 @@
   "published": "2026-12-15"
  },
  "/service-areas/marion-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/maurice-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/maurice-ia/water-damage-restoration/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
@@ -3139,6 +3199,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/sinai-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sinai-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/sioux-center-ia/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -3455,6 +3523,14 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/volin-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/volin-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/wakefield-ne/": {
   "modified": "2026-12-15",
   "published": "2026-10-20"
@@ -3476,6 +3552,14 @@
   "published": "2026-12-15"
  },
  "/service-areas/wentworth-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/wilmont-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/wilmont-mn/water-damage-restoration/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
  },
