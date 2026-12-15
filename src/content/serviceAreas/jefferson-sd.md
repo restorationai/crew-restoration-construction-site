@@ -31,7 +31,7 @@ Water damage restoration and emergency water removal are frequent calls here, of
 
 ## Coverage and how fast we can get there
 
-Jefferson is reached from our Sioux City office at 4700 Gordon Dr, Ste 102, Sioux City, IA, a short run up I-29 and local highways through North Sioux City and across the state line into Union County. Because the office is close by rather than across the state, we are not routing a crew and equipment trailer from a distant metro before work can start. Call [(712) 717-5283](tel:+17127175283) to get a crew scheduled for Jefferson and the surrounding Union County area.
+Jefferson is reached from our Sioux City office at 4700 Gordon Dr, Sioux City, IA, a short run up I-29 and local highways through North Sioux City and across the state line into Union County. Because the office is close by rather than across the state, we are not routing a crew and equipment trailer from a distant metro before work can start. Call [(712) 717-5283](tel:+17127175283) to get a crew scheduled for Jefferson and the surrounding Union County area.
 
 ## Building stock, site conditions, and permits in Jefferson
 

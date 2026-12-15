@@ -39,7 +39,7 @@ When a property needs more than cleanup, our reconstruction services and renovat
 
 ## Coverage and how fast we can get there
 
-Moville is a short drive northeast of Sioux City along Route 20, and our Sioux City office at 4700 Gordon Dr, Ste 102 gives us a direct run out to Moville and the rest of Woodbury County without crossing back through Sioux Falls. Call [(712) 717-5283](tel:+17127175283) to reach the office and get a crew scheduled for your property.
+Moville is a short drive northeast of Sioux City along Route 20, and our Sioux City office at 4700 Gordon Dr gives us a direct run out to Moville and the rest of Woodbury County without crossing back through Sioux Falls. Call [(712) 717-5283](tel:+17127175283) to reach the office and get a crew scheduled for your property.
 
 ## Building stock, site conditions, and permits in Moville
 

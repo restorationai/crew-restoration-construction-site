@@ -19,7 +19,7 @@ state: "IA"
 primary: false
 rendered: true
 ---
-Crew Restoration & Construction operates a dedicated [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, handling water damage, fire and smoke recovery, storm response, mold remediation, biohazard cleanup, and reconstruction for homeowners, landlords, and commercial property managers across the city. Work is scoped and documented to the IICRC S500 and S700 standards, with crews prepared to coordinate directly with your insurance carrier so the paperwork moves alongside the drying equipment, not after it.
+Crew Restoration & Construction operates a dedicated [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, handling water damage, fire and smoke recovery, storm response, mold remediation, biohazard cleanup, and reconstruction for homeowners, landlords, and commercial property managers across the city. Work is scoped and documented to the IICRC S500 and S700 standards, with crews prepared to coordinate directly with your insurance carrier so the paperwork moves alongside the drying equipment, not after it.
 
 ## Restoration emergencies common in Sioux City
 

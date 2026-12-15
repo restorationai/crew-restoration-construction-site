@@ -35,7 +35,7 @@ Fire damage restoration and smoke damage restoration cover everything from a kit
 
 ## Coverage and how fast we can get there
 
-Winnebago is served out of our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106. From there, crews travel north on US Highway 75, a route of roughly twenty miles that runs along the Missouri River bluffs through Dakota City and into Thurston County. That proximity means we're not routing equipment and drying gear across the state to reach a Winnebago property.
+Winnebago is served out of our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Sioux City, IA 51106. From there, crews travel north on US Highway 75, a route of roughly twenty miles that runs along the Missouri River bluffs through Dakota City and into Thurston County. That proximity means we're not routing equipment and drying gear across the state to reach a Winnebago property.
 
 ## Building stock, site conditions, and permits in Winnebago
 

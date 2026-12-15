@@ -41,7 +41,7 @@ We also handle contents restoration and storage, reconstruction services, and em
 
 ## Coverage and how fast we can get there
 
-Walthill is served from our Sioux City office at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106, not from a distant regional hub. Crews head north out of Sioux City on US-75, which runs directly through this stretch of the Missouri River valley and keeps the drive straightforward in most weather. We don't promise a specific arrival window for Walthill calls, but the route is short enough that it doesn't add the kind of delay a longer rural dispatch would.
+Walthill is served from our Sioux City office at 4700 Gordon Dr, Sioux City, IA 51106, not from a distant regional hub. Crews head north out of Sioux City on US-75, which runs directly through this stretch of the Missouri River valley and keeps the drive straightforward in most weather. We don't promise a specific arrival window for Walthill calls, but the route is short enough that it doesn't add the kind of delay a longer rural dispatch would.
 
 ## Building stock, site conditions, and permits in Walthill
 

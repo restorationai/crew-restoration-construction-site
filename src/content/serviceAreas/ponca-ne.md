@@ -35,7 +35,7 @@ Sewage cleanup and sanitization responds to backups from aging municipal or sept
 
 ## Coverage and how fast we can get there
 
-Our Sioux City office at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106 sits roughly 20 miles southeast of Ponca. Crews typically travel north on US Highway 20 and Nebraska Highway 12, crossing the Missouri River corridor into Dixon County. Call [(712) 717-5283](tel:+17127175283) for emergency service, and we'll get a crew routed toward Ponca as soon as scheduling allows; we do not promise a specific arrival window, but proximity keeps travel time short compared to crews based farther away.
+Our Sioux City office at 4700 Gordon Dr, Sioux City, IA 51106 sits roughly 20 miles southeast of Ponca. Crews typically travel north on US Highway 20 and Nebraska Highway 12, crossing the Missouri River corridor into Dixon County. Call [(712) 717-5283](tel:+17127175283) for emergency service, and we'll get a crew routed toward Ponca as soon as scheduling allows; we do not promise a specific arrival window, but proximity keeps travel time short compared to crews based farther away.
 
 ## Building stock, site conditions, and permits in Ponca
 
