@@ -667,6 +667,18 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/beaver-creek-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/beaver-creek-mn/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/beaver-creek-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/beresford-sd/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -919,6 +931,22 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/chancellor-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/chancellor-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/colton-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/colton-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/crooks-sd/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1042,6 +1070,14 @@
  "/service-areas/dakota-dunes-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/davis-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/davis-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/dell-rapids-sd/": {
   "modified": "2026-12-06",
@@ -1639,6 +1675,18 @@
   "modified": "2026-12-06",
   "published": "2026-07-26"
  },
+ "/service-areas/hills-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hills-mn/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hills-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/hinton-ia/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
@@ -1771,6 +1819,14 @@
   "modified": "2026-12-06",
   "published": "2026-10-04"
  },
+ "/service-areas/inwood-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/inwood-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/jefferson-sd/": {
   "modified": "2026-12-06",
   "published": "2026-10-21"
@@ -1830,6 +1886,18 @@
  "/service-areas/kingsley-ia/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/larchwood-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/larchwood-ia/flood-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/larchwood-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/lawton-ia/": {
   "modified": "2026-12-06",
@@ -1950,6 +2018,14 @@
  "/service-areas/lennox-sd/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/lester-ia/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lester-ia/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/luverne-mn/": {
   "modified": "2026-12-06",
@@ -2150,6 +2226,14 @@
  "/service-areas/merrill-ia/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-07-26"
+ },
+ "/service-areas/monroe-sd/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/monroe-sd/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/moville-ia/": {
   "modified": "2026-12-06",
@@ -2918,6 +3002,14 @@
  "/service-areas/south-sioux-city-ne/": {
   "modified": "2026-12-06",
   "published": "2026-10-19"
+ },
+ "/service-areas/steen-mn/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/steen-mn/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/tea-sd/": {
   "modified": "2026-12-06",
