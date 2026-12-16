@@ -36,7 +36,7 @@ Every job starts with an assessment of what's affected and what local and state 
 
 ## Coordinating with Families, Landlords, and Insurance
 
-Biohazard cleanup almost always involves more than one party: a grieving family, a landlord trying to re-lease a unit, a property manager answering to an HOA or ownership group, sometimes an insurance adjuster. Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr works directly with whoever is managing the property so the family isn't the one fielding calls about scheduling or scope. Most homeowner and renter's insurance policies cover biohazard remediation under specific circumstances, and we document the work with the photos and disposal records carriers typically request.
+Biohazard cleanup almost always involves more than one party: a grieving family, a landlord trying to re-lease a unit, a property manager answering to an HOA or ownership group, sometimes an insurance adjuster. Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102 works directly with whoever is managing the property so the family isn't the one fielding calls about scheduling or scope. Most homeowner and renter's insurance policies cover biohazard remediation under specific circumstances, and we document the work with the photos and disposal records carriers typically request.
 
 ## Local note
 

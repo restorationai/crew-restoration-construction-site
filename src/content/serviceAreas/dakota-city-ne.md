@@ -35,7 +35,7 @@ Mold remediation and mold inspection and testing matter here because of how long
 
 ## Coverage and how fast we can get there
 
-Our Sioux City office at 4700 Gordon Dr, Sioux City, IA 51106 is a short crossing from Dakota City, typically a run down I-29 and across the Missouri River into Nebraska on Highway 20. That proximity means we're not routing a crew across the state to reach a basement flood or a storm-damaged roof in Dakota City, we're coming from just over the river. Call [(712) 717-5283](tel:+17127175283) to get a crew scheduled; we'll walk through what's happening on-site before we arrive so we can bring the right equipment the first time.
+Our Sioux City office at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106 is a short crossing from Dakota City, typically a run down I-29 and across the Missouri River into Nebraska on Highway 20. That proximity means we're not routing a crew across the state to reach a basement flood or a storm-damaged roof in Dakota City, we're coming from just over the river. Call [(712) 717-5283](tel:+17127175283) to get a crew scheduled; we'll walk through what's happening on-site before we arrive so we can bring the right equipment the first time.
 
 ## Building stock, site conditions, and permits in Dakota City
 

@@ -19,7 +19,7 @@ state: "NE"
 primary: false
 rendered: true
 ---
-Crew Restoration & Construction handles water damage, fire and smoke recovery, mold remediation, storm cleanup, and reconstruction for homeowners and property managers in Emerson, Nebraska. Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, coordinates the Emerson calls, so you're working with a crew that knows the route and the building stock rather than a dispatcher reading off a map.
+Crew Restoration & Construction handles water damage, fire and smoke recovery, mold remediation, storm cleanup, and reconstruction for homeowners and property managers in Emerson, Nebraska. Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, coordinates the Emerson calls, so you're working with a crew that knows the route and the building stock rather than a dispatcher reading off a map.
 
 ## Restoration emergencies common in Emerson
 

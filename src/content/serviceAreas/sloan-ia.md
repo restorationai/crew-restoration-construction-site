@@ -19,7 +19,7 @@ state: "IA"
 primary: false
 rendered: true
 ---
-Crew Restoration & Construction handles water, fire, storm, and mold damage for homes and small commercial buildings in Sloan, dispatching crews from our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr. Whether it's a basement taking on water after spring runoff, a kitchen fire, or a sewer backup, we document the loss for your insurance carrier and get drying or cleanup started without the guesswork of a DIY fix. IICRC-trained technicians handle the scope; we handle the paperwork.
+Crew Restoration & Construction handles water, fire, storm, and mold damage for homes and small commercial buildings in Sloan, dispatching crews from our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102. Whether it's a basement taking on water after spring runoff, a kitchen fire, or a sewer backup, we document the loss for your insurance carrier and get drying or cleanup started without the guesswork of a DIY fix. IICRC-trained technicians handle the scope; we handle the paperwork.
 
 ## Restoration emergencies common in Sloan
 

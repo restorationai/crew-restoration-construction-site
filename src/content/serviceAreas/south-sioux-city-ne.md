@@ -31,7 +31,7 @@ Water damage restoration and emergency water removal address the river-bottom se
 
 ## Coverage and how fast we can get there
 
-Our Sioux City office at 4700 Gordon Dr, Sioux City, IA 51106 sits just a few minutes from South Sioux City across the Missouri River via South Bridge or the Combination Bridge on Highway 77/20. That short crossing means our crews can reach South Sioux City properties quickly for scoping and mitigation work without a long drive from a distant headquarters. Call [(712) 717-5283](tel:+17127175283) to schedule service or report an active emergency, and we'll talk through what's happening on-site before anyone arrives.
+Our Sioux City office at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106 sits just a few minutes from South Sioux City across the Missouri River via South Bridge or the Combination Bridge on Highway 77/20. That short crossing means our crews can reach South Sioux City properties quickly for scoping and mitigation work without a long drive from a distant headquarters. Call [(712) 717-5283](tel:+17127175283) to schedule service or report an active emergency, and we'll talk through what's happening on-site before anyone arrives.
 
 ## Building stock, site conditions, and permits in South Sioux City
 

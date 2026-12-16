@@ -35,7 +35,7 @@ Mold inspection, testing, and remediation matter in a town where damp basements 
 
 ## Coverage and how fast we can get there
 
-Wakefield is served out of our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, rather than from a crew based hours away. That office sits close enough to Dixon County that crews traveling to Wakefield are working a short regional trip rather than a cross-state haul, using the same highway corridors that connect Sioux City to the surrounding farm towns. We don't publish minute-by-minute arrival estimates because actual travel time depends on the storm, the road conditions, and how many calls are coming in at once, but reaching Wakefield from Sioux City is a standard part of our coverage area, not an edge case.
+Wakefield is served out of our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, rather than from a crew based hours away. That office sits close enough to Dixon County that crews traveling to Wakefield are working a short regional trip rather than a cross-state haul, using the same highway corridors that connect Sioux City to the surrounding farm towns. We don't publish minute-by-minute arrival estimates because actual travel time depends on the storm, the road conditions, and how many calls are coming in at once, but reaching Wakefield from Sioux City is a standard part of our coverage area, not an edge case.
 
 ## Building stock, site conditions, and permits in Wakefield
 

@@ -35,7 +35,7 @@ Fire damage restoration and smoke damage restoration cover the full cycle after 
 
 ## Coverage and how fast we can get there
 
-Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Sioux City, IA 51106 sits roughly a twenty-minute drive from Lawton, with Iowa Highway 12 providing the direct route northeast out of Sioux City into Woodbury County. That proximity means a crew can be dispatched to a Lawton property without routing through Sioux Falls or another regional office. Call [(712) 717-5283](tel:+17127175283) to reach the Sioux City team directly and get a crew scheduled for your property.
+Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106 sits roughly a twenty-minute drive from Lawton, with Iowa Highway 12 providing the direct route northeast out of Sioux City into Woodbury County. That proximity means a crew can be dispatched to a Lawton property without routing through Sioux Falls or another regional office. Call [(712) 717-5283](tel:+17127175283) to reach the Sioux City team directly and get a crew scheduled for your property.
 
 ## Building stock, site conditions, and permits in Lawton
 

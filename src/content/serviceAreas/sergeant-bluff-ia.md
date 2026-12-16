@@ -35,7 +35,7 @@ Mold inspection and testing, along with mold remediation, matter anywhere a base
 
 ## Coverage and how fast we can get there
 
-Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Sioux City, IA 51106 sits a short drive from Sergeant Bluff via Highway 75 South or I-29, putting most of the city within easy reach for scheduled response. We cover the full span of Sergeant Bluff, from the residential streets near the airport and industrial park out to homes closer to the river bottoms. Call ahead so we can plan the visit around the scope of the damage and get equipment loaded for the trip.
+Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102, Sioux City, IA 51106 sits a short drive from Sergeant Bluff via Highway 75 South or I-29, putting most of the city within easy reach for scheduled response. We cover the full span of Sergeant Bluff, from the residential streets near the airport and industrial park out to homes closer to the river bottoms. Call ahead so we can plan the visit around the scope of the damage and get equipment loaded for the trip.
 
 ## Building stock, site conditions, and permits in Sergeant Bluff
 

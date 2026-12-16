@@ -32,7 +32,7 @@ We start with a visual inspection and moisture mapping to find where water is ac
 
 ## Coverage Across Sioux City
 
-Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr handles mold remediation work across the city, from riverfront commercial properties to residential blocks further from the floodplain. Because moisture sources vary so much by location, part of the first visit is always about understanding what's feeding the growth, whether that's grading around the foundation, a cracked sump pit, or condensation off poorly insulated ductwork in an older attic.
+Our [Sioux City office](/locations/sioux-city-ia/) at 4700 Gordon Dr, Ste 102 handles mold remediation work across the city, from riverfront commercial properties to residential blocks further from the floodplain. Because moisture sources vary so much by location, part of the first visit is always about understanding what's feeding the growth, whether that's grading around the foundation, a cracked sump pit, or condensation off poorly insulated ductwork in an older attic.
 
 ## Local note
 
