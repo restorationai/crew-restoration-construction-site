@@ -41,10 +41,10 @@ const bg = backgroundImage ? srcsetFor(backgroundImage) : {};
     <div class="absolute inset-0 bg-gradient-to-r from-white/85 via-white/45 to-white/10 z-0"></div>
   )}
 
-  <div class="container-wide relative z-10 pt-10 pb-14 md:pt-12 md:pb-16 text-left lg:grid lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-12 lg:items-center">
+  <div class="container-wide relative z-10 pt-6 pb-14 md:pt-12 md:pb-16 text-left lg:grid lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-12 lg:items-center">
     <div class="max-w-2xl">
-      <h1 class={`mb-6 drop-shadow-lg text-4xl md:text-5xl lg:text-6xl ${leftScrim ? "text-white" : ""}`}>{title}</h1>
-      {subtitle && <p class={`text-xl md:text-2xl mb-10 drop-shadow-md ${leftScrim ? "text-white" : "text-dark/90"}`}>{subtitle}</p>}
+      <h1 class={`mb-4 md:mb-6 drop-shadow-lg text-[2rem] max-md:leading-[1.12] md:text-5xl lg:text-6xl ${leftScrim ? "text-white" : ""}`}>{title}</h1>
+      {subtitle && <p class={`text-lg md:text-2xl mb-6 md:mb-10 drop-shadow-md ${leftScrim ? "text-white" : "text-dark/90"}`}>{subtitle}</p>}
       <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center flex-wrap">
         <a
           href={`tel:${brand.phoneRaw}`}

@@ -14,6 +14,7 @@
     "Basement Water Cleanup",
     "Basement Waterproofing",
     "Flooded Basement",
+    "Flooded Basement Cleanup",
     "Flooding Cleanup",
     "Sump Pit",
     "Sump Pump",
@@ -67,6 +68,7 @@
     "Dishwasher Overflow",
     "Drain and Sink Overflow Cleanup",
     "Emergency Water Restoration",
+    "Flood Water Removal",
     "Kitchen Sink Overflow Cleanup",
     "Plumbing Overflow",
     "Plumbing Overflow Cleanup",
@@ -93,6 +95,7 @@
     "Fire Restoration"
   ],
   "flood-damage-restoration": [
+    "Emergency Flood Cleanup",
     "Flood Damage",
     "Flood Damage Cleaning",
     "Flood Restoration",
@@ -182,6 +185,7 @@
     "Re-roofing",
     "Roof Installation",
     "Roof Repair",
+    "Roof Replacement",
     "Roofing Contractor",
     "Shingles",
     "Tear Off and Replace Shingles",
@@ -207,6 +211,7 @@
   "smoke-damage-restoration": [
     "Fire Smoke Cleanup",
     "Smoke Damage",
+    "Smoke Odor Removal",
     "Soot Removal"
   ],
   "storm-damage-restoration": [
