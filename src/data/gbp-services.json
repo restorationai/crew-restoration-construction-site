@@ -10,6 +10,7 @@
     "Remove Insulation in Attic"
   ],
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Basement Water Cleanup",
     "Basement Waterproofing",
@@ -126,6 +127,7 @@
     "Kitchen Remodeling",
     "New Building Construction",
     "Paint Outdoors",
+    "Remodeler",
     "Repair Drywall",
     "Repair Flooring",
     "Replace Insulation in Attic",
@@ -147,6 +149,7 @@
     "Black Mold Removal",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Damage",
     "Mold Damage Restoration",
@@ -173,6 +176,7 @@
   ],
   "reconstruction": [
     "Demolition",
+    "Demolition Contractor",
     "Exterior Structural Repairs",
     "Interior Structural Repairs",
     "Post-damage Rebuild and Renovation",
@@ -182,13 +186,18 @@
   "roofing": [
     "Asphalt Shingles",
     "Ice Damming Cleanup",
+    "Metal Roofing",
     "Re-roofing",
+    "Roof Inspection",
     "Roof Installation",
     "Roof Repair",
     "Roof Replacement",
     "Roofing Contractor",
+    "Shingle Roofing",
     "Shingles",
+    "Standing Seam Metal Roof",
     "Tear Off and Replace Shingles",
+    "TPO Roofing",
     "Water Damage Roofing"
   ],
   "sewage-cleanup": [
@@ -228,9 +237,13 @@
     "Wind Damage Repair",
     "Wind Damage Restoration"
   ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
+  ],
   "water-damage-restoration": [
     "Attic Water Damage Cleanup",
     "Carpet Water Extraction",
+    "Dehumidification",
     "Dry Out",
     "Drying Water Damaged Property",
     "Drywall Water Damage Cleanup",

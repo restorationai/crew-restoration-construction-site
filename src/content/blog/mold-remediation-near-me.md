@@ -87,7 +87,7 @@ Here's the immediate checklist:
 5. Call an IICRC-certified remediation company for an assessment, not just a phone quote.
 6. Notify your insurance company if the mold is tied to a covered event.
 
-For Sioux Falls homeowners, Crew Restoration & Construction (IICRC-certified, licensed in SD, serving the metro since 2015) handles mold remediation assessments and can coordinate the full scope from containment through clearance. Reach them at (605) 965-2727.
+For Sioux Falls homeowners, Crew Restoration & Construction (IICRC-certified, licensed in SD, serving the metro since 2015) handles [mold removal in Sioux Falls](/services/mold-remediation/), starting with an assessment, and can coordinate the full scope from containment through clearance. Reach them at (605) 965-2727.
 
 If you're not sure whether what you're seeing is actually mold, read [Black Mold vs Regular Mold: How To Tell the Difference](/blog/black-mold-vs-regular-mold/) before calling.
 
@@ -95,4 +95,4 @@ If you're not sure whether what you're seeing is actually mold, read [Black Mold
 
 **About Crew Restoration & Construction**
 
-Crew Restoration & Construction is an IICRC-certified restoration company based in Sioux Falls, SD, serving the metro and surrounding communities since 2015 (SD license 3814). Their services include mold remediation, water damage restoration, fire damage restoration, storm damage restoration, sewage cleanup, biohazard cleanup, asbestos abatement, and general contracting. Estimates can be requested at estimates@crewthatcares.com or by calling (605) 965-2727.
+Crew Restoration & Construction is an IICRC-certified restoration company based in Sioux Falls, SD, serving the metro and surrounding communities since 2015 (SD license 3814). Their services include [mold remediation](/services/mold-remediation/), [mold inspection](/services/mold-inspection-testing/), water damage restoration, fire damage restoration, storm damage restoration, sewage cleanup, biohazard cleanup, asbestos abatement, and general contracting. Estimates can be requested at estimates@crewthatcares.com or by calling (605) 965-2727.

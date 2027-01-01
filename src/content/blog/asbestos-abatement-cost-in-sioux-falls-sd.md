@@ -79,7 +79,7 @@ The process runs in a fixed sequence: test first, then abate under containment, 
 
 Stop disturbing the material and get it tested before you do anything else, including sanding, cutting, or dry-sweeping. Disturbing suspect material is what turns a simple removal into an air-quality problem, per the [EPA's asbestos guidance](https://www.epa.gov/asbestos).
 
-If you're mid-renovation and a contractor has already paused work, request a written scope with the lab results attached before approving any abatement cost. [Crew Restoration & Construction](/) coordinates the testing, the abatement, and the rebuild as one sequence, which is usually faster than managing three separate vendors.
+If you're mid-renovation and a contractor has already paused work, request a written scope with the lab results attached before approving any abatement cost. [Crew Restoration & Construction](/) coordinates the testing, the [asbestos abatement](/services/asbestos-abatement/), and the rebuild as one sequence, which is usually faster than managing three separate vendors.
 
 Every home and every material situation is different, and the ranges above are typical figures, not a quote. [Request a written scope from Crew Restoration & Construction](/contact/) before any work begins, and you'll know the real number for your specific project, not just the range.
 
