@@ -71,7 +71,7 @@ If you suspect a material in your home contains asbestos, stop any demolition or
 
 Don't sand, scrape, drill, or vacuum the suspect material. Those actions are exactly what releases fibers into the air. If you're planning a remodel that touches ceilings, flooring, or older insulation, build testing into your timeline before you book the rest of the work, including anything involving [reconstruction](/services/reconstruction/) after the abatement is complete.
 
-Crew Restoration & Construction handles asbestos testing and abatement for homes and buildings across the Sioux Falls area, and the team coordinates the reconstruction work that typically follows once a space is cleared. [Call Crew Restoration & Construction at (605) 965-2727](tel:+16059652727) to talk through what you found and what testing looks like for your situation, or review [typical abatement costs](/blog/asbestos-abatement-cost-in-sioux-falls-sd/) in Sioux Falls before you start getting quotes.
+Crew Restoration & Construction handles asbestos testing and [asbestos abatement near you](/services/asbestos-abatement/) for homes and buildings across the Sioux Falls area, and the team coordinates the reconstruction work that typically follows once a space is cleared. [Call Crew Restoration & Construction at (605) 965-2727](tel:+16059652727) to talk through what you found and what testing looks like for your situation, or review [typical abatement costs](/blog/asbestos-abatement-cost-in-sioux-falls-sd/) in Sioux Falls before you start getting quotes.
 
 A remodel in an older McKennan Park or Whittier-area home shouldn't stall out over asbestos uncertainty. Testing first and hiring a contractor who documents every step keeps the project moving and keeps your family or tenants safe.
 
